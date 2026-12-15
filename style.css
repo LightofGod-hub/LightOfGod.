@@ -1,0 +1,693 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: black;
+    padding: 15px 10px 12px;
+    text-align: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-area img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo-area h1 {
+    color: white;
+    font-size: 20px;
+    line-height: 1.2;
+    text-transform: uppercase;
+    text-align: left;
+}
+
+.logo-area h1 span {
+    color: gold;
+    display: block;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.logo-area h1 .imole {
+    color: blue;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #333;
+    width: 100%;
+}
+
+.nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    padding: 4px 2px;
+}
+
+.nav a:hover {
+    color: gold;
+    border-bottom: 1px solid gold;
+}
+
+.give-btn {
+    background: gold;
+    color: black !important;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* WELCOME IMAGE */
+
+.welcome-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+    background: #f4f7ff;
+}
+
+.welcome-image img {
+    width: 90%;
+    max-width: 700px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+/* PROPHET SECTION */
+
+.prophet-section {
+    background: linear-gradient(135deg, #eaf1ff, #ffffff);
+    padding: 45px 20px;
+}
+
+.prophet-heading {
+    text-align: center;
+    font-size: 28px;
+    color: #102c64;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+/* PROPHET CARD */
+
+.prophet-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    max-width: 650px;
+    margin: auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+}
+
+/* PASTOR IMAGE */
+
+.daniel {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid blue;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/* PASTOR DETAILS */
+
+.prophet-info {
+    text-align: left;
+}
+
+.prophet-info h3 {
+    color: #102c64;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.prophet-info h4 {
+    color: #b38b00;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.prophet-info h5 {
+    color: #555;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .welcome-image img {
+        height: 220px;
+    }
+
+    .prophet-heading {
+        font-size: 23px;
+    }
+
+    .prophet-card {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .daniel {
+        width: 130px;
+        height: 130px;
+    }
+
+    .prophet-info h3 {
+        font-size: 16px;
+    }
+
+    .prophet-info h4,
+    .prophet-info h5 {
+        font-size: 12px;
+    }
+}
+.bible-verse {
+    background: #102c64;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+}
+
+.bible-verse h2 {
+    color: gold;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.bible-verse p {
+    font-size: 20px;
+    font-style: italic;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: auto;
+}
+
+.bible-verse h4 {
+    color: gold;
+    margin-top: 15px;
+}
+.light {
+      background: #158cff,
+}
+.footer {
+    background: #102c64;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 30px;
+    line-height: 2;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+.order {
+   text-align: center;  
+   background: #edf2ff; 
+}
+.bluff {
+      width: 420px;
+      height: 560px;
+}
+.blue {
+      background: #edf2ff;
+}
+.complaint-heading {
+    text-align: center;
+    color: #102c64;
+    margin: 25px 0;
+}
+
+.blue {
+    background: linear-gradient(135deg, #102c64, #158cff);
+    padding: 50px 15px;
+}
+
+.complaint-form {
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+.complaint-form h2 {
+    text-align: center;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.complaint-form label {
+    display: block;
+    color: white;
+    margin: 15px 0 7px;
+}
+
+.complaint-form input,
+.complaint-form textarea,
+.complaint-form select {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+.complaint-form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.complaint-form button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* VIDEO PAGE */
+
+.video-page {
+    background: linear-gradient(135deg, #edf2ff, #dce8ff);
+    padding: 40px 20px;
+    min-height: 70vh;
+}
+
+/* ON THIS DAY HEADING */
+
+.day-heading {
+    text-align: center;
+    color: #102c64;
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+.day-heading i {
+    font-style: normal;
+    border-bottom: 4px solid gold;
+    padding-bottom: 10px;
+}
+
+/* VIDEO GALLERY */
+
+.video-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* GLASS VIDEO CARDS */
+
+.video-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 15px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(16, 44, 100, 0.15);
+}
+
+/* ALL VIDEOS */
+
+.video-card video {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    background: black;
+}
+
+/* VIDEO TITLES */
+
+.video-card h3 {
+    color: #102c64;
+    font-size: 21px;
+    margin-top: 18px;
+    letter-spacing: 1px;
+}
+
+/* VIDEO DATES */
+
+.video-card p {
+    color: #b38b00;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .day-heading {
+        font-size: 25px;
+    }
+
+    .video-card video {
+        height: 210px;
+    }
+
+    .video-card h3 {
+        font-size: 18px;
+    }
+}
+.donate-section {
+    background: linear-gradient(135deg, #102c64, #158cff);
+    padding: 50px 15px;
+}
+
+.donate-card {
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+.donate-card h2 {
+    color: gold;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.donate-card h3 {
+    color: white;
+    margin: 25px 0 15px;
+}
+
+.donate-card p {
+    color: white;
+    line-height: 1.8;
+    margin: 10px 0;
+}
+
+.account-number {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: gold !important;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    margin-top: 20px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.whatsapp-btn:hover {
+    background: #128C7E;
+}
+/* ABOUT PAGE */
+
+.about-page {
+    background: #edf2ff;
+    color: #26344d;
+}
+
+/* HERO SECTION */
+
+.about-hero {
+    background: linear-gradient(135deg, #102c64, #158cff);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.about-hero h1 {
+    font-size: 35px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.about-hero p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.about-hero p:first-of-type {
+    color: gold;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* INTRODUCTION */
+
+.about-intro {
+    max-width: 900px;
+    margin: auto;
+    padding: 60px 25px;
+    text-align: center;
+}
+
+.about-intro h2,
+.about-beliefs h2,
+.about-activities h2 {
+    color: #102c64;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.about-intro p {
+    font-size: 17px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+/* MISSION, VISION AND VALUES */
+
+.about-mission {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 40px 20px;
+    background: #dce8ff;
+}
+
+.mission-card {
+    max-width: 320px;
+    flex: 1 1 250px;
+    padding: 30px;
+    text-align: center;
+    background: rgba(255,255,255,0.45);
+    backdrop-filter: blur(15px);
+    border: 1px solid white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(16,44,100,0.12);
+}
+
+.mission-card h2 {
+    color: #102c64;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    line-height: 1.8;
+}
+
+/* PASTOR SECTION */
+
+.about-pastor {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+}
+
+.about-pastor h2 {
+    color: #102c64;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.about-pastor img {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid gold;
+    margin-bottom: 20px;
+}
+
+.about-pastor h3 {
+    color: #102c64;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.about-pastor h4 {
+    color: #b38b00;
+    margin-bottom: 10px;
+}
+
+.about-pastor p {
+    max-width: 650px;
+    margin: 10px auto;
+    line-height: 1.8;
+}
+
+/* BELIEFS */
+
+.about-beliefs {
+    padding: 60px 25px;
+    text-align: center;
+    background: #edf2ff;
+}
+
+.about-beliefs p {
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* ACTIVITIES */
+
+.about-activities {
+    padding: 60px 20px;
+    text-align: center;
+    background: white;
+}
+
+.activity-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.activity-list div {
+    background: #102c64;
+    color: white;
+    padding: 18px 22px;
+    border-radius: 12px;
+    min-width: 220px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* INVITATION */
+
+.about-invitation {
+    background: linear-gradient(135deg, #102c64, #158cff);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.about-invitation h2 {
+    color: gold;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about-invitation p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+}
+
+.about-invitation a {
+    display: inline-block;
+    background: gold;
+    color: #102c64;
+    text-decoration: none;
+    padding: 13px 22px;
+    margin: 8px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.about-invitation a:hover {
+    background: white;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .about-hero h1 {
+        font-size: 25px;
+    }
+
+    .about-intro h2,
+    .about-beliefs h2,
+    .about-activities h2 {
+        font-size: 23px;
+    }
+
+    .about-pastor img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .mission-card {
+        flex-basis: 100%;
+    }
+  }
