@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Light of God Evangelical Ministries</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo-area">
+        <img src="God.jpg" alt="Church Logo">
+
+        <h1>
+            The Light of God
+            <span>Evangelical Ministries</span>
+            <span class="imole"><i>Imole Oluwa Kii Ku!</i></span>
+        </h1>
+    </div>
+
+ <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="programmes.html">Programmes</a>
+        <a href="sermons.html">Sermons</a>
+        <a href="events.html">Events</a>
+        <a href="order.html">Order</a>
+        <a href="contacts.html">Contact</a>
+        <a href="donate.html" class="give-btn">Donate</a>
+    </nav>
+
+</header>
+
+<h1 class="complaint-heading"><i>Have Anything to Say?</i></h1>
+
+<section class="blue">
+    <form class="complaint-form" onsubmit="sendComplaint(event)">
+
+        <h2>Lodge a Complaint or Drop Prayer Request</h2>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="title">Title:</label>
+        <input type="text" id="title" placeholder="Title of complaint" required>
+
+        <label for="description">Briefly Discuss:</label>
+        <textarea id="description" placeholder="Describe your complaint..." required></textarea>
+
+        <label for="witness">Were There Any Witnesses?</label>
+        <select id="witness" required>
+            <option value="">Select an option</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+        </select>
+
+        <button type="submit">Submit Complaint</button>
+
+    </form>
+</section>
+<footer class="footer">
+    <p>Copyright &copy; 2026 <span>The Light of God Evangelical Ministries.</span>All Rights Reserved.</p>
+    <p>Follow us on Facebook | Instagram | YouTube</p>
+    <p>Walking in the light of God, forever.</p>
+</footer>
+</html>
